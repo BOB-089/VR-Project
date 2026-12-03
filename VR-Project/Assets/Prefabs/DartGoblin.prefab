@@ -13,9 +13,8 @@ GameObject:
   - component: {fileID: 5880485936486919933}
   - component: {fileID: 1893634794208420596}
   - component: {fileID: 9126985707628998634}
-  - component: {fileID: -4487146931792312886}
   - component: {fileID: 7053815640149726999}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: DartGoblin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -241,27 +240,6 @@ MonoBehaviour:
   projectile: {fileID: 7180567721068543435, guid: bc0cd9f8246c7944aa828f5776e1c365, type: 3}
   firePoint: {fileID: 6036226740636282917}
   retreatDistance: 0.75
---- !u!114 &-4487146931792312886
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2169205330927825492}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1a421790bf959fe44bcb5c98060bdfd9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Archer
-  health: 15
-  damage: 5
-  attackRadius: 0.75
-  attackCooldown: 1
-  detectionRadius: 1.5
-  wanderRadius: 1
-  projectile: {fileID: 7180567721068543435, guid: 1d8acc3bc31c05e47aeb7fc467ef0785, type: 3}
-  firePoint: {fileID: 6036226740636282917}
-  retreatDistance: 0.5
 --- !u!195 &7053815640149726999
 NavMeshAgent:
   m_ObjectHideFlags: 0
@@ -293,7 +271,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5617779089992946788}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Attach
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -326,7 +304,7 @@ GameObject:
   - component: {fileID: 667699672891841614}
   - component: {fileID: 7530322429076442024}
   - component: {fileID: 9198034262770042791}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Socket
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -431,8 +409,7 @@ GameObject:
   - component: {fileID: 5357503616806907280}
   - component: {fileID: 6944772726957994894}
   - component: {fileID: 797515058325844647}
-  - component: {fileID: 4386368855927078314}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Pipe
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2016,28 +1993,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6659695385306067809}
   m_Mesh: {fileID: 0}
---- !u!64 &4386368855927078314
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6659695385306067809}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 0}
 --- !u!1 &6968878595207200251
 GameObject:
   m_ObjectHideFlags: 0
@@ -2049,7 +2004,7 @@ GameObject:
   - component: {fileID: 8688012138985636774}
   - component: {fileID: 3968135475103420172}
   - component: {fileID: 3348699956938413764}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2137,7 +2092,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6036226740636282917}
-  m_Layer: 9
+  m_Layer: 8
   m_Name: FiringPoint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
